@@ -1,8 +1,8 @@
 # Java Data Structure Applications / Java 数据结构应用
 
-A collection of Java console projects demonstrating data structures, stateful simulations, and practical problem solving. Each project includes source code, bilingual documentation, and build instructions.
+A collection of Java console, Swing and Android projects demonstrating data structures, stateful simulations, and practical problem solving. Each project includes source code, bilingual documentation, and build instructions.
 
-这里整理了我的 Java 数据结构与控制台应用作品，涵盖顺序存储、自定义链表和多电梯调度模拟。每个项目都有源代码、中英文说明及编译运行方法。
+这里整理了我的 Java 数据结构、桌面与安卓应用作品，涵盖顺序存储、自定义链表和多电梯调度模拟。每个项目都有源代码、中英文说明及编译运行方法。
 
 ## Projects / 项目列表
 
@@ -11,6 +11,9 @@ A collection of Java console projects demonstrating data structures, stateful si
 | [Elevator Simulation / 电梯调度模拟](elevator%20simulation/README.md) | Simulate passenger requests and multiple elevators / 模拟请求与多电梯运行 | FIFO queue, state machine, SCAN-inspired multi-passenger dispatch, custom console visualization / 队列、状态机、同向多乘客调度与自制调试可视化 |
 | [Audio Playlist Manager / 音频播放列表管理器](playlist%20of%20audio%20files/README.md) | Maintain song metadata and named playlists / 管理歌曲与具名播放列表 | Fixed-capacity array, positional updates, deep copy / 定长数组、按位置更新与深拷贝 |
 | [RFID Inventory Manager / RFID 库存管理器](doubly-linked%20list%20application/README.md) | Track items through shelves, carts, and checkout / 跟踪商品在货架、购物车和结账流程中的状态 | Custom doubly linked list, ordered insertion, node removal / 自定义双向链表、有序插入与节点删除 |
+| [Decision Tree Navigator / 决策树导航](decision-tree-navigator/) | Guided troubleshooting / 交互式排查 | Tree traversal and input validation / 树遍历与输入校验 |
+| [Mailbox Manager / 邮箱管理器](mailbox-manager/) | Local mail storage / 本地邮件管理 | Swing and serialization / 双界面与序列化 |
+| [Android Playlist / 安卓播放列表](android-playlist/) | Audio library / 曲目管理 | Array storage and media playback / 数组存储与音频播放 |
 
 ## Getting started / 开始使用
 

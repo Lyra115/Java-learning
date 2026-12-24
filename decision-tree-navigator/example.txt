@@ -1,0 +1,10 @@
+root
+Start
+Is the screen on?
+root 2
+on
+Yes
+Check the input source.
+off
+No
+Check the power cable.
