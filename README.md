@@ -2,7 +2,14 @@
 
 A collection of Java console, Swing and Android projects demonstrating data structures, stateful simulations, and practical problem solving. Each project includes source code, bilingual documentation, and build instructions.
 
-这里整理了我的 Java 数据结构、桌面与安卓应用作品，涵盖顺序存储、自定义链表和多电梯调度模拟。每个项目都有源代码、中英文说明及编译运行方法。
+这里整理了我的 Java 数据结构、桌面与安卓应用作品，涵盖顺序存储、自定义链表、多电梯调度模拟、多叉树、Swing 桌面界面与 Android 应用。每个项目都有源代码、中英文说明及编译运行方法。
+
+## Recommended review path / 推荐阅读顺序
+
+- **Algorithms and testing / 算法与测试：** [Elevator Simulation](elevator%20simulation/) → [Decision Tree Navigator](decision-tree-navigator/) → [RFID Inventory Manager](doubly-linked%20list%20application/).
+- **Application development / 应用开发：** [Android Playlist](android-playlist/) → [Mailbox Manager](mailbox-manager/) → [Audio Playlist Manager](playlist%20of%20audio%20files/).
+
+The documentation distinguishes implemented features, demonstration steps and known limits. / 项目说明区分已实现功能、演示步骤与已知边界。
 
 ## Projects / 项目列表
 
@@ -33,6 +40,6 @@ cd Java-learning
 - Validation, error handling, and documented trade-offs. / 输入校验、异常处理及设计权衡。
 - Instrumentation for understanding behavior: the elevator project adds a switchable step-by-step console view. / 电梯项目额外提供可切换的逐步控制台可视化，帮助理解运行过程。
 
-The projects are educational console applications. They use the standard Java libraries; they do not rely on a database, graphical interface, or real RFID/elevator hardware.
+These are educational implementations and prototypes. The console and Swing projects use standard Java libraries; the Android playlist uses the Android SDK and Gradle. The RFID and elevator projects are software simulations without hardware or database integration.
 
-这些项目是学习与实践性质的 Java 控制台程序，使用 Java 标准库，不依赖数据库、图形界面或真实 RFID/电梯硬件。
+这些是课程实践与原型作品。控制台和 Swing 项目使用 Java 标准库；安卓应用需要 Android SDK 和 Gradle。RFID 与电梯项目是软件模拟，不接入真实设备或数据库。
